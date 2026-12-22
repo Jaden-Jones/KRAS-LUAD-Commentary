@@ -32,8 +32,7 @@ keep_annotated_nonsynonymous <- function(dt) {
      !grepl("_([A-Z])[0-9]+\\1$", variant_name)]
 }
 
-# Figure theme following the journal figure rules: no box, ticks outside,
-# one sans-serif font, no grid lines.
+# Figure theme following the journal figure rules:
 pi_theme <- theme_classic(base_size = 14, base_family = "sans") +
   theme(
     panel.border      = element_blank(),
