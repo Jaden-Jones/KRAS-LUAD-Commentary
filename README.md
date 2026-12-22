@@ -62,4 +62,4 @@ Outputs are written to `output/`.
 
 ## License
 
-Add a license before publishing. The integrated LUAD repository uses GPL-3.0.
+
